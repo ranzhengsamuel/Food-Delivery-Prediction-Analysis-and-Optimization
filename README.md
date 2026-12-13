@@ -1,5 +1,7 @@
 streamlit link: [https://food-delivery-hpldksuoakkdmqmmrsfu33.streamlit.app/](https://food-delivery-hpldksuoakkdmqmmrsfu33.streamlit.app/)
 
+I did both EDA and optimization of the models i've built, for different occasions. Optimization can be found on CMSE831 files, while the EDA are the rest. 
+
 **Food Delivery Time Analysis & Prediction**
 
 This repository presents a data analytics and prediction project on food delivery times, using 3 synthetic datasets from Kaggle:
